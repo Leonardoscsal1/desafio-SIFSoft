@@ -1,0 +1,46 @@
+.history-section {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.history-text {
+    max-width: 900px;
+}
+
+.history-text p {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    line-height: 1.7em;
+    color: #ddd;
+}
+
+.history-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.history-card {
+    background: #1c1c1c;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s ease;
+}
+
+.history-card:hover {
+    transform: translateY(-8px);
+    border-color: #e51e2a;
+}
+
+.history-card img {
+    width: 130px;
+    margin-bottom: 15px;
+}
+
+.history-card p {
+    color: #ccc;
+    font-size: 0.95em;
+}
